@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Coral Cash">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFF6D8"/><stop offset=".36" stop-color="#FFC94A"/>
+    <stop offset=".62" stop-color="#F09A16"/><stop offset="1" stop-color="#B4640A"/>
+  </linearGradient>
+  <linearGradient id="p" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFE9E2"/><stop offset=".5" stop-color="#FF6F61"/>
+    <stop offset="1" stop-color="#B32528"/>
+  </linearGradient>
+  <filter id="s" x="-20%" y="-40%" width="140%" height="200%">
+    <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#050d14" flood-opacity=".8"/>
+  </filter>
+</defs>
+<g filter="url(#s)">
+  <path d="M96 62 q404 -58 708 0 q-40 96 -708 96z" fill="url(#p)" opacity=".28"/>
+  <text x="450" y="188" text-anchor="middle" font-family="DejaVu Sans" font-size="152" font-weight="900"
+        letter-spacing="4" fill="url(#g)" stroke="#0d1f2e" stroke-width="20"
+        paint-order="stroke" stroke-linejoin="round">CORAL</text>
+  <text x="450" y="188" text-anchor="middle" font-family="DejaVu Sans" font-size="152" font-weight="900"
+        letter-spacing="4" fill="url(#g)">CORAL</text>
+  <text x="450" y="286" text-anchor="middle" font-family="DejaVu Sans" font-size="112" font-weight="900"
+        letter-spacing="14" fill="#F3E9FF" stroke="#0d1f2e" stroke-width="16"
+        paint-order="stroke" stroke-linejoin="round">CASH</text>
+  <text x="450" y="286" text-anchor="middle" font-family="DejaVu Sans" font-size="112" font-weight="900"
+        letter-spacing="14" fill="#F3E9FF">CASH</text>
+  <ellipse cx="300" cy="118" rx="140" ry="14" fill="#FFFFFF" opacity=".35" transform="rotate(-3 300 118)"/>
+  <g fill="#F3E9FF" stroke="#0d1f2e" stroke-width="5">
+    <circle cx="112" cy="196" r="15"/><circle cx="788" cy="196" r="15"/>
+  </g>
+  <circle cx="112" cy="190" r="5" fill="#FFFFFF" opacity=".85"/>
+  <circle cx="788" cy="190" r="5" fill="#FFFFFF" opacity=".85"/>
+</g>
+</svg>

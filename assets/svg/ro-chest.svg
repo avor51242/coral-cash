@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Treasure chest bonus symbol">
+
+<defs>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFE9A8"/><stop offset=".45" stop-color="#F5C13B"/>
+    <stop offset=".75" stop-color="#C98A12"/><stop offset="1" stop-color="#8A5A05"/>
+  </linearGradient>
+  <linearGradient id="gCoral" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFB3A7"/><stop offset=".5" stop-color="#FF6F61"/>
+    <stop offset="1" stop-color="#C22F32"/>
+  </linearGradient>
+  <linearGradient id="gTeal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#9BF0E4"/><stop offset=".5" stop-color="#2FC4B2"/>
+    <stop offset="1" stop-color="#0C7B79"/>
+  </linearGradient>
+  <linearGradient id="gPearl" x1=".20" y1="0" x2=".8" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset=".4" stop-color="#F3E9FF"/>
+    <stop offset=".7" stop-color="#C9D8FF"/><stop offset="1" stop-color="#8FA8DA"/>
+  </linearGradient>
+  <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#D8A6FF"/><stop offset=".55" stop-color="#A855F7"/>
+    <stop offset="1" stop-color="#5B1E8C"/>
+  </linearGradient>
+  <linearGradient id="gGloss" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="gLure" cx=".5" cy=".45" r=".55">
+    <stop offset="0" stop-color="#FFFBE0"/><stop offset=".5" stop-color="#FFD447"/>
+    <stop offset="1" stop-color="#FF9A00" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#04121F" flood-opacity=".55"/>
+  </filter>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="7" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+
+<g filter="url(#shadow)">
+  <path d="M56 118 q0 -46 72 -46 q72 0 72 46 v14 h-144z" fill="url(#gGold)" stroke="#10243A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="56" y="132" width="144" height="72" rx="10" fill="#9B5A22" stroke="#10243A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="56" y="132" width="144" height="16" fill="url(#gGold)" stroke="#10243A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+  <rect x="116" y="126" width="24" height="34" rx="6" fill="url(#gGold)" stroke="#10243A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+  <circle cx="128" cy="146" r="5" fill="#10243A"/>
+  <g>
+    <circle cx="88" cy="128" r="12" fill="url(#gPearl)" stroke="#10243A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+    <circle cx="168" cy="126" r="10" fill="url(#gPearl)" stroke="#10243A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+    <circle cx="150" cy="124" r="7" fill="#FFD447" stroke="#10243A" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+  </g>
+  <ellipse cx="96" cy="150" rx="14" ry="7" fill="#FFFFFF" opacity=".22" transform="rotate(-20 96 150)"/>
+</g>
+</svg>
